@@ -9,7 +9,7 @@
     />
     <meta name="theme-color" content="#0f172a" />
     <title>Kerry Zheng | AI Engineer</title>
-    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./styles.css?v=20261210" />
   </head>
   <body>
     <header class="site-header">
@@ -123,99 +123,112 @@
         <div class="section-heading">
           <p class="eyebrow">Commercial OSS</p>
           <h2 data-i18n="projects.title">个人商业项目开源版</h2>
-          <p class="section-intro" data-i18n="projects.subtitle">精选四个可公开查看的开源项目，涵盖多 Agent 策略监控、AI 安全风控、Agent 架构范式与 AIGC 视觉流水线。</p>
+          <p class="section-intro" data-i18n="projects.subtitle">精选三个可公开查看的代表性开源项目，涵盖多 Agent 策略监控、AI 安全风控与 AIGC 视觉生成流水线。</p>
         </div>
-        <div class="project-grid">
+        <div class="project-list">
           <article class="project-card">
-            <div class="project-head">
-              <span class="project-tag" data-i18n="projects.investTag">01 · 行情监控与多 Agent</span>
+            <div class="project-overview">
+              <div class="project-meta">
+                <span class="project-index">01</span>
+                <span class="project-tag" data-i18n="projects.investTag">行情监控与多 Agent</span>
+              </div>
+              <h3>Invest Alert Bot</h3>
+              <p class="project-summary" data-i18n="projects.investBody">基于 Python Asyncio 的多标的均线监控与投资提醒系统，由规则引擎精准捕捉信号，并可选联动 TradingAgents 生成多 Agent 深度研报。</p>
+              <div class="project-stack" aria-label="Tech stack">
+                <span>Python Asyncio</span>
+                <span>Pandas</span>
+                <span>Telegram Bot</span>
+                <span>TradingAgents</span>
+                <span>Docker</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link primary-link" href="https://github.com/Formyselfonly/invest-alert-bot" target="_blank" rel="noreferrer">GitHub ↗</a>
+                <a class="project-link" href="https://formyselfonly.github.io/invest-alert-bot" target="_blank" rel="noreferrer" data-i18n="projects.liveDemo">在线展示 ↗</a>
+              </div>
             </div>
-            <h3>Invest Alert Bot</h3>
-            <p class="project-summary" data-i18n="projects.investBody">基于 Python Asyncio 的多标的均线监控与投资提醒系统，规则引擎触发精准信号，并可选接入 TradingAgents 多 Agent 深度研报分析。</p>
-            <ul class="project-highlights">
-              <li data-i18n="projects.investPoint1">多周期策略引擎：支持 4H / 1D / 1W 周期下的 6 线均线密集与 200MA 触及预警，内置防抖与冷却机制。</li>
-              <li data-i18n="projects.investPoint2">混合实时数据源：结合 WebSocket 实时流与美股、ETF、黄金历史 K 线轮询，支持 YAML 动态配置监控池。</li>
-              <li data-i18n="projects.investPoint3">Telegram 闭环交互：支持命令即时查状态与触及推送，并可联动 TradingAgents 自动生成 HTML 深度解读报告。</li>
-            </ul>
-            <div class="project-stack" aria-label="Tech stack">
-              <span>Python Asyncio</span>
-              <span>Pandas</span>
-              <span>Telegram Bot</span>
-              <span>TradingAgents</span>
-              <span>Docker</span>
-            </div>
-            <div class="project-links">
-              <a class="project-link primary-link" href="https://github.com/Formyselfonly/invest-alert-bot" target="_blank" rel="noreferrer">GitHub ↗</a>
-              <a class="project-link" href="https://formyselfonly.github.io/invest-alert-bot" target="_blank" rel="noreferrer" data-i18n="projects.liveDemo">在线展示 ↗</a>
+            <div class="project-details">
+              <div class="project-feature">
+                <strong data-i18n="projects.investF1Title">多周期策略引擎</strong>
+                <p data-i18n="projects.investF1Body">支持 4H / 1D / 1W 周期下的 6 线均线密集（20/60/120 MA & EMA）与 200MA 触及预警，内置防抖与冷却机制。</p>
+              </div>
+              <div class="project-feature">
+                <strong data-i18n="projects.investF2Title">混合实时数据源</strong>
+                <p data-i18n="projects.investF2Body">结合 WebSocket 实时行情流与美股、ETF、黄金历史 K 线轮询，支持通过 YAML 动态配置监控标的池。</p>
+              </div>
+              <div class="project-feature">
+                <strong data-i18n="projects.investF3Title">Telegram 闭环交互</strong>
+                <p data-i18n="projects.investF3Body">支持命令即时查询状态与触及推送，并可选触发 TradingAgents 多 Agent 协同生成 HTML 深度解读报告。</p>
+              </div>
             </div>
           </article>
 
           <article class="project-card">
-            <div class="project-head">
-              <span class="project-tag" data-i18n="projects.guardTag">02 · AI 风控与安全助手</span>
+            <div class="project-overview">
+              <div class="project-meta">
+                <span class="project-index">02</span>
+                <span class="project-tag" data-i18n="projects.guardTag">AI 风控与安全助手</span>
+              </div>
+              <h3>RemoteJobGuard</h3>
+              <p class="project-summary" data-i18n="projects.guardBody">面向求职与日常沟通场景的轻量级 AI 安全风控 Telegram Bot，基于知识库与结构化 Prompt 快速识别高风险链接、面试话术与诈骗套路。</p>
+              <div class="project-stack" aria-label="Tech stack">
+                <span>LLM Prompting</span>
+                <span>RAG</span>
+                <span>Telegram Bot</span>
+                <span>Risk Scoring</span>
+                <span>Bilingual</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link primary-link" href="https://github.com/Formyselfonly/KerryWeb3Guard" target="_blank" rel="noreferrer" data-i18n="projects.viewProject">查看项目 ↗</a>
+              </div>
             </div>
-            <h3>RemoteJobGuard</h3>
-            <p class="project-summary" data-i18n="projects.guardBody">面向求职与日常沟通场景的轻量级 AI 安全风控 Telegram Bot，基于知识库与结构化 Prompt 快速识别高风险链接、面试话术与诈骗套路。</p>
-            <ul class="project-highlights">
-              <li data-i18n="projects.guardPoint1">链接与页面安全检测：分析可疑域名特征、钓鱼文案与品牌一致性，输出 0–100 风险评分与判定依据。</li>
-              <li data-i18n="projects.guardPoint2">聊天与面试风险识别：识别招聘沟通中的诱导话术、虚假背书与高危操作指令，给出可执行的防骗建议。</li>
-              <li data-i18n="projects.guardPoint3">轻量双语体验：支持中英文双语交互与社区黑名单举报，无重型依赖，响应迅速且易于扩展。</li>
-            </ul>
-            <div class="project-stack" aria-label="Tech stack">
-              <span>LLM Prompting</span>
-              <span>RAG</span>
-              <span>Telegram Bot</span>
-              <span>Risk Scoring</span>
-              <span>Bilingual</span>
-            </div>
-            <div class="project-links">
-              <a class="project-link primary-link" href="https://github.com/Formyselfonly/KerryWeb3Guard" target="_blank" rel="noreferrer" data-i18n="projects.viewProject">查看项目 ↗</a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-head">
-              <span class="project-tag" data-i18n="projects.agentCoreTag">03 · Agent 架构设计模式</span>
-            </div>
-            <h3>AgentCore8</h3>
-            <p class="project-summary" data-i18n="projects.agentCoreBody">系统梳理并实现八种主流 AI Agent 设计模式的开源工程实践，提供可直接复用的 Prompt 模板、执行循环与工具集成思路。</p>
-            <ul class="project-highlights">
-              <li data-i18n="projects.agentCorePoint1">覆盖核心范式：涵盖 TAO 循环、REA 推理评估、Plan-and-Execute、分层多 Agent 与规则反射等经典模式。</li>
-              <li data-i18n="projects.agentCorePoint2">记忆与工具增强：包含向量记忆增强（Memory-Augmented）与 Toolformer 风格工具调用设计，便于架构选型对照。</li>
-              <li data-i18n="projects.agentCorePoint3">框架无关易集成：定义清晰的输入输出协议与调用示例，可平滑接入 LangChain、OpenAI SDK 或自研 Python Agent。</li>
-            </ul>
-            <div class="project-stack" aria-label="Tech stack">
-              <span>Prompt Engineering</span>
-              <span>Multi-Agent</span>
-              <span>Tool Use</span>
-              <span>Memory</span>
-              <span>LangChain</span>
-            </div>
-            <div class="project-links">
-              <a class="project-link primary-link" href="https://github.com/Formyselfonly/AgentCore8" target="_blank" rel="noreferrer" data-i18n="projects.viewProject">查看项目 ↗</a>
+            <div class="project-details">
+              <div class="project-feature">
+                <strong data-i18n="projects.guardF1Title">链接与页面安全检测</strong>
+                <p data-i18n="projects.guardF1Body">自动分析可疑域名特征、钓鱼文案与官方品牌一致性，输出 0–100 风险评分、判定依据与处置建议。</p>
+              </div>
+              <div class="project-feature">
+                <strong data-i18n="projects.guardF2Title">聊天与面试风险识别</strong>
+                <p data-i18n="projects.guardF2Body">针对招聘沟通与社交对话，识别诱导话术、虚假背书与高危操作指令，提前拦截潜在欺诈风险。</p>
+              </div>
+              <div class="project-feature">
+                <strong data-i18n="projects.guardF3Title">轻量双语产品体验</strong>
+                <p data-i18n="projects.guardF3Body">支持中英文双语交互与社区黑名单举报，无重型风控引擎依赖，响应迅速且易于二次扩展。</p>
+              </div>
             </div>
           </article>
 
           <article class="project-card">
-            <div class="project-head">
-              <span class="project-tag" data-i18n="projects.portraitTag">04 · AIGC 视觉生成流水线</span>
+            <div class="project-overview">
+              <div class="project-meta">
+                <span class="project-index">03</span>
+                <span class="project-tag" data-i18n="projects.portraitTag">AIGC 视觉生成流水线</span>
+              </div>
+              <h3>AI Portrait Gen</h3>
+              <p class="project-summary" data-i18n="projects.portraitBody">基于 LivePortrait 与 DeepFace 构建的自动化人脸驱动与身份置信度校验流水线，端到端完成从单张人像到动态视频生成与一致性评估。</p>
+              <div class="project-stack" aria-label="Tech stack">
+                <span>LivePortrait</span>
+                <span>DeepFace</span>
+                <span>PyTorch</span>
+                <span>OpenCV</span>
+                <span>uv</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link primary-link" href="https://github.com/Formyselfonly/ai-portrait-gen" target="_blank" rel="noreferrer" data-i18n="projects.viewProject">查看项目 ↗</a>
+              </div>
             </div>
-            <h3>AI Portrait Gen</h3>
-            <p class="project-summary" data-i18n="projects.portraitBody">基于 LivePortrait 与 DeepFace 构建的自动化人脸驱动与身份置信度校验流水线，端到端完成从单张人像到动态视频生成与一致性评估。</p>
-            <ul class="project-highlights">
-              <li data-i18n="projects.portraitPoint1">端到端生成管线：利用 LivePortrait 隐式关键点与运动迁移（stitching & retargeting），自动生成 512×512+ 人脸驱动视频。</li>
-              <li data-i18n="projects.portraitPoint2">身份一致性量化：集成 DeepFace（ArcFace）对输出视频随机抽帧比对，自动生成可量化的身份匹配置信度报告。</li>
-              <li data-i18n="projects.portraitPoint3">工程化依赖隔离：采用 uv 隔离 PyTorch 与 TensorFlow 环境冲突，并配套轻量 Web Studio 界面用于上传与驱动演示。</li>
-            </ul>
-            <div class="project-stack" aria-label="Tech stack">
-              <span>LivePortrait</span>
-              <span>DeepFace</span>
-              <span>PyTorch</span>
-              <span>OpenCV</span>
-              <span>uv</span>
-            </div>
-            <div class="project-links">
-              <a class="project-link primary-link" href="https://github.com/Formyselfonly/ai-portrait-gen" target="_blank" rel="noreferrer" data-i18n="projects.viewProject">查看项目 ↗</a>
+            <div class="project-details">
+              <div class="project-feature">
+                <strong data-i18n="projects.portraitF1Title">端到端驱动生成管线</strong>
+                <p data-i18n="projects.portraitF1Body">利用 LivePortrait 隐式关键点与运动迁移（stitching & retargeting），自动生成 512×512 以上人脸驱动视频。</p>
+              </div>
+              <div class="project-feature">
+                <strong data-i18n="projects.portraitF2Title">身份一致性自动量化</strong>
+                <p data-i18n="projects.portraitF2Body">集成 DeepFace（ArcFace）对输出视频随机抽帧比对源图，自动汇总并输出可量化的身份匹配置信度报告。</p>
+              </div>
+              <div class="project-feature">
+                <strong data-i18n="projects.portraitF3Title">工程化依赖隔离与演示</strong>
+                <p data-i18n="projects.portraitF3Body">通过 uv 隔离 PyTorch 与 TensorFlow 依赖冲突，并配套轻量 Web Studio 界面支持人像上传与预设驱动演示。</p>
+              </div>
             </div>
           </article>
         </div>
@@ -259,6 +272,6 @@
       <a href="#top" data-i18n="footer.backTop">返回顶部</a>
     </footer>
 
-    <script src="./script.js"></script>
+    <script src="./script.js?v=20261210"></script>
   </body>
 </html>

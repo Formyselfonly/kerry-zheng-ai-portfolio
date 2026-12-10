@@ -28,45 +28,45 @@ const translations = {
     "skills.title": "面向 AI 产品交付的技能栈",
     "projects.title": "个人商业项目开源版",
     "projects.subtitle":
-      "精选四个可公开查看的开源项目，涵盖多 Agent 策略监控、AI 安全风控、Agent 架构范式与 AIGC 视觉流水线。",
+      "精选三个可公开查看的代表性开源项目，涵盖多 Agent 策略监控、AI 安全风控与 AIGC 视觉生成流水线。",
     "projects.viewProject": "查看项目 ↗",
     "projects.liveDemo": "在线展示 ↗",
-    "projects.investTag": "01 · 行情监控与多 Agent",
+    "projects.investTag": "行情监控与多 Agent",
     "projects.investBody":
-      "基于 Python Asyncio 的多标的均线监控与投资提醒系统，规则引擎触发精准信号，并可选接入 TradingAgents 多 Agent 深度研报分析。",
-    "projects.investPoint1":
-      "多周期策略引擎：支持 4H / 1D / 1W 周期下的 6 线均线密集与 200MA 触及预警，内置防抖与冷却机制。",
-    "projects.investPoint2":
-      "混合实时数据源：结合 WebSocket 实时流与美股、ETF、黄金历史 K 线轮询，支持 YAML 动态配置监控池。",
-    "projects.investPoint3":
-      "Telegram 闭环交互：支持命令即时查状态与触及推送，并可联动 TradingAgents 自动生成 HTML 深度解读报告。",
-    "projects.guardTag": "02 · AI 风控与安全助手",
+      "基于 Python Asyncio 的多标的均线监控与投资提醒系统，由规则引擎精准捕捉信号，并可选联动 TradingAgents 生成多 Agent 深度研报。",
+    "projects.investF1Title": "多周期策略引擎",
+    "projects.investF1Body":
+      "支持 4H / 1D / 1W 周期下的 6 线均线密集（20/60/120 MA & EMA）与 200MA 触及预警，内置防抖与冷却机制。",
+    "projects.investF2Title": "混合实时数据源",
+    "projects.investF2Body":
+      "结合 WebSocket 实时行情流与美股、ETF、黄金历史 K 线轮询，支持通过 YAML 动态配置监控标的池。",
+    "projects.investF3Title": "Telegram 闭环交互",
+    "projects.investF3Body":
+      "支持命令即时查询状态与触及推送，并可选触发 TradingAgents 多 Agent 协同生成 HTML 深度解读报告。",
+    "projects.guardTag": "AI 风控与安全助手",
     "projects.guardBody":
       "面向求职与日常沟通场景的轻量级 AI 安全风控 Telegram Bot，基于知识库与结构化 Prompt 快速识别高风险链接、面试话术与诈骗套路。",
-    "projects.guardPoint1":
-      "链接与页面安全检测：分析可疑域名特征、钓鱼文案与品牌一致性，输出 0–100 风险评分与判定依据。",
-    "projects.guardPoint2":
-      "聊天与面试风险识别：识别招聘沟通中的诱导话术、虚假背书与高危操作指令，给出可执行的防骗建议。",
-    "projects.guardPoint3":
-      "轻量双语体验：支持中英文双语交互与社区黑名单举报，无重型依赖，响应迅速且易于扩展。",
-    "projects.agentCoreTag": "03 · Agent 架构设计模式",
-    "projects.agentCoreBody":
-      "系统梳理并实现八种主流 AI Agent 设计模式的开源工程实践，提供可直接复用的 Prompt 模板、执行循环与工具集成思路。",
-    "projects.agentCorePoint1":
-      "覆盖核心范式：涵盖 TAO 循环、REA 推理评估、Plan-and-Execute、分层多 Agent 与规则反射等经典模式。",
-    "projects.agentCorePoint2":
-      "记忆与工具增强：包含向量记忆增强（Memory-Augmented）与 Toolformer 风格工具调用设计，便于架构选型对照。",
-    "projects.agentCorePoint3":
-      "框架无关易集成：定义清晰的输入输出协议与调用示例，可平滑接入 LangChain、OpenAI SDK 或自研 Python Agent。",
-    "projects.portraitTag": "04 · AIGC 视觉生成流水线",
+    "projects.guardF1Title": "链接与页面安全检测",
+    "projects.guardF1Body":
+      "自动分析可疑域名特征、钓鱼文案与官方品牌一致性，输出 0–100 风险评分、判定依据与处置建议。",
+    "projects.guardF2Title": "聊天与面试风险识别",
+    "projects.guardF2Body":
+      "针对招聘沟通与社交对话，识别诱导话术、虚假背书与高危操作指令，提前拦截潜在欺诈风险。",
+    "projects.guardF3Title": "轻量双语产品体验",
+    "projects.guardF3Body":
+      "支持中英文双语交互与社区黑名单举报，无重型风控引擎依赖，响应迅速且易于二次扩展。",
+    "projects.portraitTag": "AIGC 视觉生成流水线",
     "projects.portraitBody":
       "基于 LivePortrait 与 DeepFace 构建的自动化人脸驱动与身份置信度校验流水线，端到端完成从单张人像到动态视频生成与一致性评估。",
-    "projects.portraitPoint1":
-      "端到端生成管线：利用 LivePortrait 隐式关键点与运动迁移（stitching & retargeting），自动生成 512×512+ 人脸驱动视频。",
-    "projects.portraitPoint2":
-      "身份一致性量化：集成 DeepFace（ArcFace）对输出视频随机抽帧比对，自动生成可量化的身份匹配置信度报告。",
-    "projects.portraitPoint3":
-      "工程化依赖隔离：采用 uv 隔离 PyTorch 与 TensorFlow 环境冲突，并配套轻量 Web Studio 界面用于上传与驱动演示。",
+    "projects.portraitF1Title": "端到端驱动生成管线",
+    "projects.portraitF1Body":
+      "利用 LivePortrait 隐式关键点与运动迁移（stitching & retargeting），自动生成 512×512 以上人脸驱动视频。",
+    "projects.portraitF2Title": "身份一致性自动量化",
+    "projects.portraitF2Body":
+      "集成 DeepFace（ArcFace）对输出视频随机抽帧比对源图，自动汇总并输出可量化的身份匹配置信度报告。",
+    "projects.portraitF3Title": "工程化依赖隔离与演示",
+    "projects.portraitF3Body":
+      "通过 uv 隔离 PyTorch 与 TensorFlow 依赖冲突，并配套轻量 Web Studio 界面支持人像上传与预设驱动演示。",
     "education.title": "教育背景",
     "education.yangtze": "长江大学",
     "education.master": "电子信息（人工智能）硕士 · 2022.09 - 2025.06",
@@ -109,45 +109,45 @@ const translations = {
     "skills.title": "A stack built for AI product delivery",
     "projects.title": "Open-source editions of personal commercial projects",
     "projects.subtitle":
-      "Four public open-source projects spanning multi-agent market monitoring, AI safety screening, agent architecture patterns, and AIGC video pipelines.",
+      "Three selected public open-source projects spanning multi-agent market monitoring, AI safety screening, and AIGC video generation pipelines.",
     "projects.viewProject": "View Project ↗",
     "projects.liveDemo": "Live Demo ↗",
-    "projects.investTag": "01 · Market Monitor & Multi-Agent",
+    "projects.investTag": "Market Monitor & Multi-Agent",
     "projects.investBody":
       "A Python Asyncio moving-average monitor and alert system combining deterministic signal rules with optional TradingAgents multi-agent LLM reports.",
-    "projects.investPoint1":
-      "Multi-timeframe engine: detects 6-line MA cluster density and 200MA touches across 4H / 1D / 1W bars with cooldown and debounce controls.",
-    "projects.investPoint2":
-      "Hybrid market feeds: streams real-time WebSocket data alongside US equities, ETF, and gold bars with YAML-driven watchlist config.",
-    "projects.investPoint3":
-      "Telegram workflow: supports instant /status queries, touch alerts, and optional TradingAgents HTML deep-dive reports.",
-    "projects.guardTag": "02 · AI Risk & Safety Assistant",
+    "projects.investF1Title": "Multi-Timeframe Strategy Engine",
+    "projects.investF1Body":
+      "Detects 6-line MA cluster density (20/60/120 MA & EMA) and 200MA touches across 4H / 1D / 1W bars with cooldown and debounce controls.",
+    "projects.investF2Title": "Hybrid Market Data Feeds",
+    "projects.investF2Body":
+      "Streams real-time WebSocket quotes alongside US equities, ETF, and gold bars with YAML-driven watchlist management.",
+    "projects.investF3Title": "Telegram Alert & Report Loop",
+    "projects.investF3Body":
+      "Supports instant /status queries, touch alerts, and optional TradingAgents HTML deep-dive report generation.",
+    "projects.guardTag": "AI Risk & Safety Assistant",
     "projects.guardBody":
       "A lightweight AI safety Telegram bot for job seekers and daily messaging, using a knowledge base and structured prompts to flag risky links and scam patterns.",
-    "projects.guardPoint1":
-      "Link & page inspection: evaluates suspicious domains, phishing wording, and brand consistency with a 0–100 risk score and rationale.",
-    "projects.guardPoint2":
-      "Chat & interview screening: spots manipulative tactics, fake authority, and risky requests with actionable safety advice.",
-    "projects.guardPoint3":
-      "Lightweight bilingual UX: supports English and Chinese workflows plus community blacklist reporting with fast, low-overhead deployment.",
-    "projects.agentCoreTag": "03 · Agent Design Patterns",
-    "projects.agentCoreBody":
-      "An open-source engineering reference implementing eight mainstream AI Agent design patterns with reusable prompt templates, loops, and tool integrations.",
-    "projects.agentCorePoint1":
-      "Core paradigms covered: TAO loop, REA reasoning-assessment, Plan-and-Execute, hierarchical multi-agent, and reflexive agents.",
-    "projects.agentCorePoint2":
-      "Memory & tool patterns: includes vector memory-augmented and Toolformer-style tool-using templates for side-by-side comparison.",
-    "projects.agentCorePoint3":
-      "Framework-agnostic design: clean I/O protocols and examples ready for LangChain, OpenAI Agent SDK, or custom Python agents.",
-    "projects.portraitTag": "04 · AIGC Video Pipeline",
+    "projects.guardF1Title": "Link & Page Safety Inspection",
+    "projects.guardF1Body":
+      "Evaluates suspicious domain patterns, phishing wording, and brand consistency with a 0–100 risk score and clear rationale.",
+    "projects.guardF2Title": "Chat & Interview Risk Screening",
+    "projects.guardF2Body":
+      "Identifies manipulative tactics, fake authority, and high-risk requests in recruiting or messaging threads with actionable advice.",
+    "projects.guardF3Title": "Lightweight Bilingual UX",
+    "projects.guardF3Body":
+      "Delivers fast English and Chinese workflows plus community blacklist reporting with minimal infrastructure overhead.",
+    "projects.portraitTag": "AIGC Video Pipeline",
     "projects.portraitBody":
       "An automated portrait animation and identity-confidence pipeline built on LivePortrait and DeepFace, from single source portrait to verified driving video.",
-    "projects.portraitPoint1":
-      "End-to-end generation: drives 512×512+ portrait videos using LivePortrait implicit keypoints, motion transfer, and stitching/retargeting.",
-    "projects.portraitPoint2":
-      "Quantified identity checks: samples generated frames with DeepFace (ArcFace) to produce repeatable match-confidence reports.",
-    "projects.portraitPoint3":
-      "Clean engineering setup: isolates PyTorch and TensorFlow dependencies via uv, paired with a lightweight Web Studio demo UI.",
+    "projects.portraitF1Title": "End-to-End Driving Pipeline",
+    "projects.portraitF1Body":
+      "Generates 512×512+ animated portrait videos via LivePortrait implicit keypoints, motion transfer, and stitching/retargeting.",
+    "projects.portraitF2Title": "Automated Identity Verification",
+    "projects.portraitF2Body":
+      "Samples generated frames with DeepFace (ArcFace) against the source portrait to produce quantified match-confidence reports.",
+    "projects.portraitF3Title": "Clean Isolation & Web Studio",
+    "projects.portraitF3Body":
+      "Isolates PyTorch and TensorFlow dependencies using uv, paired with a lightweight Web Studio UI for uploads and driving presets.",
     "education.title": "Education",
     "education.yangtze": "Yangtze University",
     "education.master": "M.Eng. in Electronic Information, Artificial Intelligence · 2022.09 - 2025.06",
