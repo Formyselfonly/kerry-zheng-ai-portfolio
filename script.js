@@ -27,9 +27,6 @@ const translations = {
     "strengths.businessBody": "参与情感陪伴、智能客服、游戏 NPC、AI 风控与 AI 产品评测等产品。",
     "skills.title": "面向 AI 产品交付的技能栈",
     "projects.title": "个人商业项目开源版",
-    "projects.dafeiyuTitle": "大肥鱼鱼咖",
-    "projects.dafeiyuBody":
-      "基于 AstrBot 魔改的 QQ 官方 AI 机器人 SaaS：fish-console 用户中心、付费与接鱼绑定，托管对话引擎，免本地部署养鱼。",
     "projects.viewProject": "查看项目",
     "projects.investBody": "基于均线策略的投资提醒机器人，接入行情数据并通过 Telegram 推送趋势与触及信号。",
     "projects.guardBody": "基于知识库和 AI 的 Telegram Bot，用于远程工作面试、招聘信息与岗位风险识别。",
@@ -77,9 +74,6 @@ const translations = {
       "Delivered systems across emotional companion apps, customer service, game NPCs, AI risk control, and AI product evaluation.",
     "skills.title": "A stack built for AI product delivery",
     "projects.title": "Open-source editions of personal commercial projects",
-    "projects.dafeiyuTitle": "Da Fei Yu Cafe",
-    "projects.dafeiyuBody":
-      "QQ official AI bot SaaS built on a customized AstrBot stack: fish-console, billing, bot onboarding, and a hosted chat engine—no local deploy.",
     "projects.viewProject": "View Project",
     "projects.investBody":
       "An investment alert bot that watches moving-average signals and sends Telegram notifications for trend and touch alerts.",
