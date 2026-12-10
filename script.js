@@ -27,12 +27,46 @@ const translations = {
     "strengths.businessBody": "参与情感陪伴、智能客服、游戏 NPC、AI 风控与 AI 产品评测等产品。",
     "skills.title": "面向 AI 产品交付的技能栈",
     "projects.title": "个人商业项目开源版",
-    "projects.viewProject": "查看项目",
-    "projects.investBody": "基于均线策略的投资提醒机器人，接入行情数据并通过 Telegram 推送趋势与触及信号。",
-    "projects.guardBody": "基于知识库和 AI 的 Telegram Bot，用于远程工作面试、招聘信息与岗位风险识别。",
-    "projects.liveDemo": "在线展示",
-    "projects.agentCoreBody": "基于 Prompt 工程实现八种主流 AI Agent 设计模式，适合学习和复用 Agent 架构思路。",
-    "projects.portraitBody": "人脸识别与 AI 视频换脸项目，探索 AIGC 在视觉生成方向的应用。",
+    "projects.subtitle":
+      "精选四个可公开查看的开源项目，涵盖多 Agent 策略监控、AI 安全风控、Agent 架构范式与 AIGC 视觉流水线。",
+    "projects.viewProject": "查看项目 ↗",
+    "projects.liveDemo": "在线展示 ↗",
+    "projects.investTag": "01 · 行情监控与多 Agent",
+    "projects.investBody":
+      "基于 Python Asyncio 的多标的均线监控与投资提醒系统，规则引擎触发精准信号，并可选接入 TradingAgents 多 Agent 深度研报分析。",
+    "projects.investPoint1":
+      "多周期策略引擎：支持 4H / 1D / 1W 周期下的 6 线均线密集与 200MA 触及预警，内置防抖与冷却机制。",
+    "projects.investPoint2":
+      "混合实时数据源：结合 WebSocket 实时流与美股、ETF、黄金历史 K 线轮询，支持 YAML 动态配置监控池。",
+    "projects.investPoint3":
+      "Telegram 闭环交互：支持命令即时查状态与触及推送，并可联动 TradingAgents 自动生成 HTML 深度解读报告。",
+    "projects.guardTag": "02 · AI 风控与安全助手",
+    "projects.guardBody":
+      "面向求职与日常沟通场景的轻量级 AI 安全风控 Telegram Bot，基于知识库与结构化 Prompt 快速识别高风险链接、面试话术与诈骗套路。",
+    "projects.guardPoint1":
+      "链接与页面安全检测：分析可疑域名特征、钓鱼文案与品牌一致性，输出 0–100 风险评分与判定依据。",
+    "projects.guardPoint2":
+      "聊天与面试风险识别：识别招聘沟通中的诱导话术、虚假背书与高危操作指令，给出可执行的防骗建议。",
+    "projects.guardPoint3":
+      "轻量双语体验：支持中英文双语交互与社区黑名单举报，无重型依赖，响应迅速且易于扩展。",
+    "projects.agentCoreTag": "03 · Agent 架构设计模式",
+    "projects.agentCoreBody":
+      "系统梳理并实现八种主流 AI Agent 设计模式的开源工程实践，提供可直接复用的 Prompt 模板、执行循环与工具集成思路。",
+    "projects.agentCorePoint1":
+      "覆盖核心范式：涵盖 TAO 循环、REA 推理评估、Plan-and-Execute、分层多 Agent 与规则反射等经典模式。",
+    "projects.agentCorePoint2":
+      "记忆与工具增强：包含向量记忆增强（Memory-Augmented）与 Toolformer 风格工具调用设计，便于架构选型对照。",
+    "projects.agentCorePoint3":
+      "框架无关易集成：定义清晰的输入输出协议与调用示例，可平滑接入 LangChain、OpenAI SDK 或自研 Python Agent。",
+    "projects.portraitTag": "04 · AIGC 视觉生成流水线",
+    "projects.portraitBody":
+      "基于 LivePortrait 与 DeepFace 构建的自动化人脸驱动与身份置信度校验流水线，端到端完成从单张人像到动态视频生成与一致性评估。",
+    "projects.portraitPoint1":
+      "端到端生成管线：利用 LivePortrait 隐式关键点与运动迁移（stitching & retargeting），自动生成 512×512+ 人脸驱动视频。",
+    "projects.portraitPoint2":
+      "身份一致性量化：集成 DeepFace（ArcFace）对输出视频随机抽帧比对，自动生成可量化的身份匹配置信度报告。",
+    "projects.portraitPoint3":
+      "工程化依赖隔离：采用 uv 隔离 PyTorch 与 TensorFlow 环境冲突，并配套轻量 Web Studio 界面用于上传与驱动演示。",
     "education.title": "教育背景",
     "education.yangtze": "长江大学",
     "education.master": "电子信息（人工智能）硕士 · 2022.09 - 2025.06",
@@ -74,16 +108,46 @@ const translations = {
       "Delivered systems across emotional companion apps, customer service, game NPCs, AI risk control, and AI product evaluation.",
     "skills.title": "A stack built for AI product delivery",
     "projects.title": "Open-source editions of personal commercial projects",
-    "projects.viewProject": "View Project",
+    "projects.subtitle":
+      "Four public open-source projects spanning multi-agent market monitoring, AI safety screening, agent architecture patterns, and AIGC video pipelines.",
+    "projects.viewProject": "View Project ↗",
+    "projects.liveDemo": "Live Demo ↗",
+    "projects.investTag": "01 · Market Monitor & Multi-Agent",
     "projects.investBody":
-      "An investment alert bot that watches moving-average signals and sends Telegram notifications for trend and touch alerts.",
+      "A Python Asyncio moving-average monitor and alert system combining deterministic signal rules with optional TradingAgents multi-agent LLM reports.",
+    "projects.investPoint1":
+      "Multi-timeframe engine: detects 6-line MA cluster density and 200MA touches across 4H / 1D / 1W bars with cooldown and debounce controls.",
+    "projects.investPoint2":
+      "Hybrid market feeds: streams real-time WebSocket data alongside US equities, ETF, and gold bars with YAML-driven watchlist config.",
+    "projects.investPoint3":
+      "Telegram workflow: supports instant /status queries, touch alerts, and optional TradingAgents HTML deep-dive reports.",
+    "projects.guardTag": "02 · AI Risk & Safety Assistant",
     "projects.guardBody":
-      "A Telegram bot powered by a knowledge base and AI, used to screen remote-job interviews, postings, and role-related risks.",
-    "projects.liveDemo": "Live Demo",
+      "A lightweight AI safety Telegram bot for job seekers and daily messaging, using a knowledge base and structured prompts to flag risky links and scam patterns.",
+    "projects.guardPoint1":
+      "Link & page inspection: evaluates suspicious domains, phishing wording, and brand consistency with a 0–100 risk score and rationale.",
+    "projects.guardPoint2":
+      "Chat & interview screening: spots manipulative tactics, fake authority, and risky requests with actionable safety advice.",
+    "projects.guardPoint3":
+      "Lightweight bilingual UX: supports English and Chinese workflows plus community blacklist reporting with fast, low-overhead deployment.",
+    "projects.agentCoreTag": "03 · Agent Design Patterns",
     "projects.agentCoreBody":
-      "An implementation of eight mainstream AI Agent design patterns based on prompt engineering, useful for learning and reuse.",
+      "An open-source engineering reference implementing eight mainstream AI Agent design patterns with reusable prompt templates, loops, and tool integrations.",
+    "projects.agentCorePoint1":
+      "Core paradigms covered: TAO loop, REA reasoning-assessment, Plan-and-Execute, hierarchical multi-agent, and reflexive agents.",
+    "projects.agentCorePoint2":
+      "Memory & tool patterns: includes vector memory-augmented and Toolformer-style tool-using templates for side-by-side comparison.",
+    "projects.agentCorePoint3":
+      "Framework-agnostic design: clean I/O protocols and examples ready for LangChain, OpenAI Agent SDK, or custom Python agents.",
+    "projects.portraitTag": "04 · AIGC Video Pipeline",
     "projects.portraitBody":
-      "A face recognition and AI video face-swap project exploring visual-generation use cases in AIGC.",
+      "An automated portrait animation and identity-confidence pipeline built on LivePortrait and DeepFace, from single source portrait to verified driving video.",
+    "projects.portraitPoint1":
+      "End-to-end generation: drives 512×512+ portrait videos using LivePortrait implicit keypoints, motion transfer, and stitching/retargeting.",
+    "projects.portraitPoint2":
+      "Quantified identity checks: samples generated frames with DeepFace (ArcFace) to produce repeatable match-confidence reports.",
+    "projects.portraitPoint3":
+      "Clean engineering setup: isolates PyTorch and TensorFlow dependencies via uv, paired with a lightweight Web Studio demo UI.",
     "education.title": "Education",
     "education.yangtze": "Yangtze University",
     "education.master": "M.Eng. in Electronic Information, Artificial Intelligence · 2022.09 - 2025.06",
